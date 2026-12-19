@@ -1,0 +1,41 @@
+[
+  {
+    "control": "ACCESS",
+    "owner": "API team",
+    "state": "SUPPORTED",
+    "references": [
+      "A1"
+    ]
+  },
+  {
+    "control": "SESSION",
+    "owner": "Identity team",
+    "state": "STALE",
+    "references": [
+      "S1"
+    ]
+  },
+  {
+    "control": "STORAGE",
+    "owner": "Platform team",
+    "state": "FAILED",
+    "references": [
+      "C1"
+    ]
+  },
+  {
+    "control": "LOGGING",
+    "owner": "Operations",
+    "state": "CONFLICT",
+    "references": [
+      "L1",
+      "L2"
+    ]
+  },
+  {
+    "control": "RECOVERY",
+    "owner": "Resilience team",
+    "state": "MISSING",
+    "references": []
+  }
+]

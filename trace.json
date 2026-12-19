@@ -1,0 +1,32 @@
+[
+  [
+    3,
+    "old label after rotation",
+    false
+  ],
+  [
+    4,
+    "replacement",
+    true
+  ],
+  [
+    5,
+    "second device after Jo reset",
+    false
+  ],
+  [
+    5,
+    "replacement after Jo reset",
+    false
+  ],
+  [
+    5,
+    "Lee after Jo reset",
+    true
+  ],
+  [
+    15,
+    "Lee at idle boundary",
+    false
+  ]
+]

@@ -1,0 +1,17 @@
+{
+ "as_of":"2026-12-19",
+ "catalog":{
+  "ACCESS":{"owner":"API team","valid_days":7},
+  "SESSION":{"owner":"Identity team","valid_days":7},
+  "STORAGE":{"owner":"Platform team","valid_days":14},
+  "LOGGING":{"owner":"Operations","valid_days":14},
+  "RECOVERY":{"owner":"Resilience team","valid_days":30}
+ },
+ "observations":[
+  {"control":"ACCESS","ref":"A1","date":"2026-12-18","result":"pass"},
+  {"control":"SESSION","ref":"S1","date":"2026-11-01","result":"pass"},
+  {"control":"STORAGE","ref":"C1","date":"2026-12-17","result":"fail"},
+  {"control":"LOGGING","ref":"L1","date":"2026-12-18","result":"pass"},
+  {"control":"LOGGING","ref":"L2","date":"2026-12-18","result":"fail"}
+ ]
+}

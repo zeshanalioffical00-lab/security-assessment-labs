@@ -1,0 +1,6 @@
+{"as_of":"2026-12-19","resources":[
+  {"name":"receipts","public":true,"encrypted":true,"versioned":true},
+  {"name":"archive","public":false,"encrypted":true,"audit":true,"versioned":false,
+   "exceptions":{"ST-04":{"owner":"Demo Ops","reason":"Migration window","until":"2026-12-22"}}},
+  {"name":"exports","public":false,"encrypted":true,"audit":true,"versioned":true}
+]}

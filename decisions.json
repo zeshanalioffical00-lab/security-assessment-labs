@@ -1,0 +1,90 @@
+[
+  {
+    "resource": "receipts",
+    "rule": "ST-01",
+    "state": "FAIL",
+    "action": "Restrict reads to approved identities.",
+    "exception": null
+  },
+  {
+    "resource": "receipts",
+    "rule": "ST-02",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "receipts",
+    "rule": "ST-03",
+    "state": "UNKNOWN",
+    "action": "Collect evidence",
+    "exception": null
+  },
+  {
+    "resource": "receipts",
+    "rule": "ST-04",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "archive",
+    "rule": "ST-01",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "archive",
+    "rule": "ST-02",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "archive",
+    "rule": "ST-03",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "archive",
+    "rule": "ST-04",
+    "state": "EXCEPTION",
+    "action": "Review before expiry",
+    "exception": {
+      "owner": "Demo Ops",
+      "reason": "Migration window",
+      "until": "2026-12-22"
+    }
+  },
+  {
+    "resource": "exports",
+    "rule": "ST-01",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "exports",
+    "rule": "ST-02",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "exports",
+    "rule": "ST-03",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  },
+  {
+    "resource": "exports",
+    "rule": "ST-04",
+    "state": "PASS",
+    "action": "None",
+    "exception": null
+  }
+]

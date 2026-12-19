@@ -1,0 +1,1730 @@
+[
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": true
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "author",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": true
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": true
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "reviewer",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "red",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Jo",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": true,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": true,
+    "action": "delete",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "read",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "edit",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "approve",
+    "allowed": false
+  },
+  {
+    "role": "guest",
+    "tenant": "blue",
+    "actor": "Lee",
+    "active": false,
+    "locked": false,
+    "action": "delete",
+    "allowed": false
+  }
+]
